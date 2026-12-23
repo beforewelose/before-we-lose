@@ -20,7 +20,7 @@ See [METHODOLOGY.md](METHODOLOGY.md) for control layers, archive principles, and
 - **A** — Reproducible experiments, raw datasets, or full public technical logs.
 - **B** — Peer-reviewed papers, formal institutional reports, or verifiable official materials.
 - **C** — Credible reporting with clear sources, lacking full primary data.
-- **D** — Unverified claims or rumors (held in `/candidates`, excluded from the main chronicle).
+- **D** — Unverified claims or rumors (held in [`/candidates`](candidates/README.md), excluded from the main chronicle).
 
 ## Timeline Ordering & Manual Pinning
 The chronicle renders in **reverse chronological order** (newest `date` at the top). Any entry can be manually pinned above the regular timeline by editing `docs/data/cases.json`:
