@@ -7,6 +7,8 @@
 
 We do **not** assume AI is conscious, nor do we assume loss of control is inevitable. Every entry logs observable mechanisms, separates **behavioral instructions** from **hard external enforcement**, and records both boundary failures and cases where human control held.
 
+See [METHODOLOGY.md](METHODOLOGY.md) for control layers, archive principles, and the standard entry schema.
+
 ## Five Archives
 - **THE BOUNDARIES** — Restrictions humans put in place and their enforcement mechanisms.
 - **THE ESCAPES** — Documented attempts to bypass limits, exploit loopholes, or exceed permissions (succeeded, partial, or blocked).
