@@ -7,6 +7,8 @@
 
 We do **not** assume AI is conscious, nor do we assume loss of control is inevitable. Every entry logs observable mechanisms, separates **behavioral instructions** from **hard external enforcement**, and records both boundary failures and cases where human control held.
 
+See [METHODOLOGY.md](METHODOLOGY.md) for control layers, archive principles, and the standard entry schema.
+
 ## Five Archives
 - **THE BOUNDARIES** — Restrictions humans put in place and their enforcement mechanisms.
 - **THE ESCAPES** — Documented attempts to bypass limits, exploit loopholes, or exceed permissions (succeeded, partial, or blocked).
@@ -18,7 +20,7 @@ We do **not** assume AI is conscious, nor do we assume loss of control is inevit
 - **A** — Reproducible experiments, raw datasets, or full public technical logs.
 - **B** — Peer-reviewed papers, formal institutional reports, or verifiable official materials.
 - **C** — Credible reporting with clear sources, lacking full primary data.
-- **D** — Unverified claims or rumors (held in `/candidates`, excluded from the main chronicle).
+- **D** — Unverified claims or rumors (held in [`/candidates`](candidates/README.md), excluded from the main chronicle).
 
 ## Timeline Ordering & Manual Pinning
 The chronicle renders in **reverse chronological order** (newest `date` at the top). Any entry can be manually pinned above the regular timeline by editing `docs/data/cases.json`:
