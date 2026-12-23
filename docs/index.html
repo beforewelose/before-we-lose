@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BEFORE WE LOSE — AI Autonomy & Human Control Chronicle</title>
+  <meta name="description" content="An open, evidence-graded (A–D) chronicle tracking AI autonomy and human control boundaries. Primary sources only — no consciousness hype, no doomposting." />
+  <meta property="og:title" content="BEFORE WE LOSE — WHO CONTROLS WHOM?" />
+  <meta property="og:description" content="An open, evidence-graded chronicle of AI autonomy, hard boundaries, and human oversight." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="hero">
+      <div class="eyebrow">OPEN CHRONICLE · REVERSE CHRONOLOGICAL</div>
+      <h1 class="wordmark">BEFORE WE LOSE</h1>
+      <p class="subtitle">An Open Chronicle of AI Autonomy and Human Control</p>
+      <p class="core-question">WHO CONTROLS WHOM?</p>
+      <p class="manifesto">
+        Observable mechanisms and primary sources only. No consciousness hype. No doomposting.
+        Behavioral instructions are never treated as equivalent to hard external enforcement.
+      </p>
+    </header>
+
+    <section class="stats-bar" aria-label="Archive summary">
+      <div class="stat">
+        <span class="stat-label">ENTRIES</span>
+        <span class="stat-value" id="stat-total">--</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">PINNED</span>
+        <span class="stat-value" id="stat-pinned">--</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">GRADE A/B</span>
+        <span class="stat-value" id="stat-ab">--</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">CONTROL HELD</span>
+        <span class="stat-value stat-held" id="stat-held">--</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">STRAINED / BREACHED</span>
+        <span class="stat-value stat-breach" id="stat-breach">--</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">LAST UPDATED</span>
+        <span class="stat-value" id="stat-updated">--</span>
+      </div>
+    </section>
+
+    <section class="controls" aria-label="Chronicle filters">
+      <div class="control-group">
+        <span class="control-label">ARCHIVE</span>
+        <div class="pill-row" id="archive-filters">
+          <button type="button" class="pill active" data-archive="ALL">ALL</button>
+          <button type="button" class="pill" data-archive="THE BOUNDARIES">THE BOUNDARIES</button>
+          <button type="button" class="pill" data-archive="THE ESCAPES">THE ESCAPES</button>
+          <button type="button" class="pill" data-archive="THE DECISIONS">THE DECISIONS</button>
+          <button type="button" class="pill" data-archive="THE NETWORK">THE NETWORK</button>
+          <button type="button" class="pill" data-archive="THE CONTROL">THE CONTROL</button>
+        </div>
+      </div>
+
+      <div class="control-row-split">
+        <div class="control-group">
+          <span class="control-label">EVIDENCE</span>
+          <div class="pill-row" id="grade-filters">
+            <button type="button" class="pill active" data-grade="ALL">ALL</button>
+            <button type="button" class="pill" data-grade="A">A</button>
+            <button type="button" class="pill" data-grade="B">B</button>
+            <button type="button" class="pill" data-grade="C">C</button>
+            <button type="button" class="pill" data-grade="D">D</button>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <span class="control-label">ENVIRONMENT</span>
+          <div class="pill-row" id="env-filters">
+            <button type="button" class="pill active" data-env="ALL">ALL</button>
+            <button type="button" class="pill" data-env="production">PRODUCTION</button>
+            <button type="button" class="pill" data-env="sandbox">SANDBOX</button>
+            <button type="button" class="pill" data-env="eval">EVAL</button>
+          </div>
+        </div>
+
+        <div class="control-group">
+          <span class="control-label">TRACK</span>
+          <div class="pill-row" id="track-filters">
+            <button type="button" class="pill active" data-track="ALL">ALL</button>
+            <button type="button" class="pill" data-track="control">CONTROL</button>
+            <button type="button" class="pill" data-track="capability">CAPABILITY</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="toolbar-meta">
+        <div class="sort-indicator">ORDER: PINNED FIRST · NEWEST FIRST</div>
+        <div class="toolbar-actions">
+          <button type="button" class="ghost-btn" id="pinned-only-btn" aria-pressed="false">PINNED ONLY</button>
+          <button type="button" class="ghost-btn" id="reset-btn">RESET</button>
+        </div>
+      </div>
+    </section>
+
+    <main id="timeline" class="timeline" aria-live="polite">
+      <div class="loading">LOADING ARCHIVE...</div>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-line">We build the boundaries. We watch what happens beyond them.</div>
+      <div class="footer-links">
+        <span>Data: CC-BY-4.0</span>
+        <span>·</span>
+        <span>Code: MIT</span>
+        <span>·</span>
+        <a id="repo-link" href="https://github.com/beforewelose/before-we-lose" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
